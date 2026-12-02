@@ -11,6 +11,8 @@ You need a licence key to use the app. Buy one at https://command-centre.uk
 
 The installer is not code-signed yet. Click **More info**, then **Run anyway**.
 
+**No "Run anyway" button?** That is Smart App Control. See the next section.
+
 ## Windows blocked it completely ("Smart App Control")
 
 Some PCs have a Windows feature called Smart App Control turned on. It can block the installer with no "Run anyway" button. This happens because we are a new, small maker and the installer is not code-signed yet. We are working on a Microsoft Store version, which will not be blocked.
