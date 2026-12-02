@@ -1,3 +1,4 @@
 2e51d0d8699df4ab8128d2b917ecf1ce859e622547ec6f5e8002131bee2dd486  CommandCentre-painter-Setup-1.0.0.exe
 4ad9ba76700eb8bff7f2ac18fe657a7f70fa706d2f9e5b2ca51d34d065d1324c  CommandCentre-carpenter-joiner-Setup-1.0.0.exe
 d389bc54cd9fddd364dae83436362d4ad13da30d7480d94f0e4cf46115900f27  CommandCentre-plumber-Setup-1.0.0.exe
+683f8e7b5a0369235709fd1d641571abda6663871f8ddc613377109dbc8fa011  CommandCentre-kitchen-bathroom-Setup-1.0.0.exe
