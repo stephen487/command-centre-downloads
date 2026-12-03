@@ -1,5 +1,5 @@
-be14120cd1fc3a1691c4cfd555f72301b29e297ae88e3f60f11d60248fee6c10  CommandCentre-painter-Setup-1.0.0.exe
-7aa8418454de57810c810a61281b7db79f01f1a475d0f6d1329d731159e4b3e4  CommandCentre-carpenter-joiner-Setup-1.0.0.exe
-1dc7bc71169adc0d5fd4c7c9d8f4253dd1ec9f5b03b0fa58cc2c9f9b5bbdafce  CommandCentre-plumber-Setup-1.0.0.exe
-570b744e75d2aa2aee0fd19ab6f8cb910f8cba4e3d60e5993e7125d9884bd98d  CommandCentre-kitchen-bathroom-Setup-1.0.0.exe
-79986e153bfecb6d3badcce423c7296afedba0d1b2d12bd58a3ee11d943dae55  CommandCentre-electrician-Setup-1.0.0.exe
+a2fc5325b63724860bc89d99faad8d33fda0fae5653f4ab92d0b9a2b8a986386  CommandCentre-painter-Setup-1.0.0.exe
+3e72267ebe6f10d68cdcbba6f28c2d9b0a3af60102895a6b7ac5aee18a390458  CommandCentre-carpenter-joiner-Setup-1.0.0.exe
+87faa12c37802a144a9621b98c8930e176ed030dc4ebdc7594f4e278cf27f8bf  CommandCentre-plumber-Setup-1.0.0.exe
+7cefd8077af3b72cd1c037ed6197cd01c3e6a9d2942cf14a6785613b8fe8c5a7  CommandCentre-kitchen-bathroom-Setup-1.0.0.exe
+df9097dc57aefd6f9387ac2eae757282c4e2509cfdd81afe4126dd9ff999b546  CommandCentre-electrician-Setup-1.0.0.exe
